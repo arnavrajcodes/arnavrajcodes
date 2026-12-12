@@ -5,20 +5,20 @@
 ### Founder of **[PixelRajWorks](https://pixelraj.in/)**
 <sub>Design-first websites, apps & brands from India &nbsp;·&nbsp; Also founder of **AERODHARA**, a concept aerospace & mobility brand</sub>
 
-<a href="https://arnavrajpurohit.pages.dev/">
+<a href="https://arnav.pixelraj.in/">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1800&color=38BDF8&center=true&vCenter=true&width=700&lines=I+run+PixelRajWorks%3A+websites%2C+apps+%26+brands.;I+design+aesthetic+frontends.;I+turn+ideas+into+live+products+with+AI.;I+build+tools+that+run+100%25+in+your+browser.;I+ship+to+the+web%2C+Android+and+Telegram.;I+write+novels+and+ship+them+as+apps.;Chess+player.+Code+debugger.+Same+brain%2C+different+board." alt="Typing intro" />
 </a>
 
 <br>
 
-<a href="https://arnavrajpurohit.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=cloudflarepages&logoColor=38BDF8" alt="Portfolio" /></a>
-<a href="https://arnavrajcodes.pages.dev/"><img src="https://img.shields.io/badge/ArnavRajCodes-1d4ed8?style=for-the-badge" alt="ArnavRajCodes" /></a>
+<a href="https://arnav.pixelraj.in/"><img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=cloudflarepages&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://code.pixelraj.in/"><img src="https://img.shields.io/badge/ArnavRajCodes-1d4ed8?style=for-the-badge" alt="ArnavRajCodes" /></a>
 <a href="https://pixelraj.in/"><img src="https://img.shields.io/badge/PixelRajWorks-2F5BFF?style=for-the-badge" alt="PixelRajWorks" /></a>
 <a href="https://aeroarcade.pages.dev/"><img src="https://img.shields.io/badge/AERO_ARCADE-06b6d4?style=for-the-badge" alt="Aero Arcade" /></a>
 <a href="https://zorpt.pages.dev/"><img src="https://img.shields.io/badge/ZORPT-1d4ed8?style=for-the-badge" alt="Zorpt" /></a>
 <a href="https://libribyarnav.pages.dev/"><img src="https://img.shields.io/badge/Libri_by_Arnav-e7e5dd?style=for-the-badge&labelColor=e7e5dd&logoColor=111" alt="Libri" /></a>
-<a href="https://arnavrajcodes.pages.dev/blog.html"><img src="https://img.shields.io/badge/Blog-7c3aed?style=for-the-badge" alt="Blog" /></a>
-<a href="https://arnavrajlinks.pages.dev/"><img src="https://img.shields.io/badge/All_my_links-334155?style=for-the-badge" alt="All links" /></a>
+<a href="https://code.pixelraj.in/blog.html"><img src="https://img.shields.io/badge/Blog-7c3aed?style=for-the-badge" alt="Blog" /></a>
+<a href="https://links.pixelraj.in/"><img src="https://img.shields.io/badge/All_my_links-334155?style=for-the-badge" alt="All links" /></a>
 <img src="https://img.shields.io/badge/Available_for_work-22c55e?style=for-the-badge" alt="Available for work" />
 
 </div>
@@ -216,16 +216,16 @@ A neuroscientist wakes up happy and finds a note in his own handwriting: *Neve i
 - 📘 [JavaScript](https://github.com/arnavrajcodes/my-notes/blob/main/javascript/js-01.md) <sub>(in progress)</sub>
 - 🎓 [CS50x Notes](https://github.com/arnavrajcodes/my-notes/blob/main/cs50-notes) <sub>(in progress)</sub>
 - 🧠 [Programming languages](https://github.com/arnavrajcodes/my-notes/blob/main/programming-basics/programming-languages.md)
-- ✍️ [Launches and write-ups on the blog](https://arnavrajcodes.pages.dev/blog.html): how each product was designed and built with AI tools
+- ✍️ [Launches and write-ups on the blog](https://code.pixelraj.in/blog.html): how each product was designed and built with AI tools
 
-<sub>🎒 **Courses are coming soon** on [ArnavRajCodes](https://arnavrajcodes.pages.dev/courses.html): project-based lessons on designing, shipping and launching web, Android and Telegram apps.</sub>
+<sub>🎒 **Courses are coming soon** on [ArnavRajCodes](https://code.pixelraj.in/courses.html): project-based lessons on designing, shipping and launching web, Android and Telegram apps.</sub>
 
 <br>
 
 ## ✦ Connect
 
 <p align="center">
-  <a href="https://arnavrajpurohit.pages.dev/" title="Portfolio">
+  <a href="https://arnav.pixelraj.in/" title="Portfolio">
     <img src="assets/ar.png" height="45" />
   </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/arnavrajcodes" title="LinkedIn">
@@ -247,7 +247,7 @@ A neuroscientist wakes up happy and finds a note in his own handwriting: *Neve i
     Personal: <a href="mailto:arnavrajcodes@outlook.com">arnavrajcodes@outlook.com</a> &nbsp;·&nbsp;
     Business: <a href="mailto:hello@pixelraj.in">hello@pixelraj.in</a> &nbsp;·&nbsp;
     Studio Instagram: <a href="https://instagram.com/pixelrajworks">@pixelrajworks</a> &nbsp;·&nbsp;
-    <a href="https://arnavrajlinks.pages.dev/">All links</a>
+    <a href="https://links.pixelraj.in/">All links</a>
   </sub>
 </p>
 
